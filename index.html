@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Girls Pajama Party 💖 Dec 18</title>
+<meta name="description" content="End-of-year Girls Pajama Party · Fri Dec 18, 2026 · 7 PM till whenever · PJs required!">
+<meta property="og:title" content="💖 Girls Pajama Party · Fri Dec 18">
+<meta property="og:description" content="PJs required. Play, drink, dance, food, games, talk & gossip (obviously). RSVP inside!">
+<meta name="theme-color" content="#ff4fa3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Pacifico&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --hot:#ff2e93; --pink:#ff7ac2; --bubble:#ffc6e5; --lilac:#b98cff; --grape:#6b2bd9;
+  --mint:#7ef3d0; --lemon:#fff27a; --ink:#2a0a3d; --cream:#fff6fb;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Nunito",system-ui,sans-serif;color:var(--ink);min-height:100vh;overflow-x:hidden;
+  background:
+    radial-gradient(circle at 15% 10%,#ffb3dc 0,transparent 40%),
+    radial-gradient(circle at 85% 20%,#d7b8ff 0,transparent 40%),
+    radial-gradient(circle at 50% 90%,#a6fff0 0,transparent 45%),
+    linear-gradient(160deg,#ff8fd0,#c79bff 50%,#ff9ecf);
+  background-attachment:fixed;
+}
+/* checker overlay */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.10;z-index:0;
+  background-image:conic-gradient(#fff 25%,transparent 0 50%,#fff 0 75%,transparent 0);
+  background-size:56px 56px;
+}
+
+/* ---------- floaties ---------- */
+#floaties{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.floaty{position:absolute;bottom:-60px;animation:rise linear infinite;filter:drop-shadow(0 4px 6px rgba(80,0,80,.2))}
+@keyframes rise{
+  0%{transform:translateY(0) rotate(0)}
+  50%{transform:translateY(-55vh) translateX(var(--dx)) rotate(180deg)}
+  100%{transform:translateY(-115vh) rotate(360deg)}
+}
+.sparkle{position:fixed;pointer-events:none;z-index:50;font-size:16px;animation:fade .8s ease-out forwards}
+@keyframes fade{to{opacity:0;transform:translateY(-24px) scale(.3) rotate(90deg)}}
+
+/* ---------- marquee ---------- */
+.marquee{position:relative;z-index:3;background:var(--ink);color:var(--lemon);overflow:hidden;white-space:nowrap;
+  font-family:"Bagel Fat One","Arial Black",Impact,sans-serif;font-size:18px;letter-spacing:1px;padding:9px 0;border-bottom:4px solid var(--hot)}
+.marquee span{display:inline-block;padding-left:100%;animation:scroll 22s linear infinite}
+@keyframes scroll{to{transform:translateX(-100%)}}
+
+/* ---------- layout ---------- */
+.wrap{position:relative;z-index:2;max-width:640px;margin:0 auto;padding:28px 18px 80px}
+.card{
+  background:var(--cream);border:4px solid var(--ink);border-radius:32px;
+  box-shadow:10px 10px 0 var(--ink);padding:34px 26px;position:relative;
+}
+.card + .card{margin-top:34px}
+
+/* ---------- hero ---------- */
+.hero{text-align:center;overflow:visible}
+.sticker{position:absolute;font-size:46px;animation:wobble 2.4s ease-in-out infinite;user-select:none}
+.sticker.s1{top:-28px;left:-18px}
+.sticker.s2{top:-30px;right:-14px;animation-delay:-.8s}
+.sticker.s3{bottom:-26px;left:18px;animation-delay:-1.4s}
+.sticker.s4{bottom:-24px;right:22px;animation-delay:-.4s}
+@keyframes wobble{0%,100%{transform:rotate(-12deg) scale(1)}50%{transform:rotate(12deg) scale(1.12)}}
+
+.badge{display:inline-block;background:var(--lemon);border:3px solid var(--ink);border-radius:999px;
+  padding:6px 16px;font-weight:900;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;transform:rotate(-3deg);
+  box-shadow:3px 3px 0 var(--ink)}
+.disco{font-size:64px;display:block;margin:14px auto 4px;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+h1{
+  font-family:"Bagel Fat One","Arial Black",Impact,sans-serif;font-weight:400;line-height:.92;margin:6px 0 4px;
+  font-size:clamp(54px,15vw,96px);
+}
+h1 .w{display:inline-block;animation:bounce 1.6s ease-in-out infinite}
+h1 .l{
+  display:inline-block;color:var(--hot);-webkit-text-stroke:3px var(--ink);
+  text-shadow:5px 5px 0 var(--ink);animation:bounce 1.4s ease-in-out infinite;
+}
+h1 .l.alt{color:var(--lilac)}
+h1 .l.alt2{color:var(--mint)}
+@keyframes bounce{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+.script{font-family:"Pacifico",cursive;font-size:clamp(26px,7vw,36px);color:var(--grape);transform:rotate(-4deg);display:inline-block;margin-top:2px}
+.tag{margin-top:14px;font-weight:800;font-size:17px}
+.tag b{background:linear-gradient(transparent 55%,var(--bubble) 0)}
+
+/* ---------- details ---------- */
+.details{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;text-align:left}
+.tile{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:14px 14px 12px;box-shadow:4px 4px 0 var(--ink);
+  transition:transform .2s}
+.tile:hover{transform:rotate(-2deg) scale(1.03)}
+.tile:nth-child(1){background:var(--bubble)}
+.tile:nth-child(2){background:#e6d6ff}
+.tile:nth-child(3){background:#d2fff1;grid-column:1/-1}
+.tile .ic{font-size:26px}
+.tile .lbl{font-size:11px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase;opacity:.7;margin-top:2px}
+.tile .val{font-weight:900;font-size:17px;line-height:1.25}
+.tile .sub{font-size:13px;font-weight:700;opacity:.75;margin-top:2px}
+.tile a{color:var(--grape)}
+
+/* ---------- countdown ---------- */
+.countdown{display:flex;justify-content:center;gap:10px;margin-top:26px}
+.cd{background:var(--ink);color:#fff;border-radius:18px;min-width:70px;padding:10px 6px;text-align:center;
+  border:3px solid var(--ink);box-shadow:4px 4px 0 var(--hot)}
+.cd .n{font-family:"Bagel Fat One","Arial Black",Impact,sans-serif;font-size:32px;color:var(--lemon);line-height:1}
+.cd .c{font-size:10px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;margin-top:4px;opacity:.85}
+.cd-msg{text-align:center;font-weight:900;margin-top:10px;font-size:14px}
+
+/* ---------- section titles ---------- */
+h2{font-family:"Bagel Fat One","Arial Black",Impact,sans-serif;font-weight:400;font-size:34px;text-align:center;line-height:1.05;margin-bottom:6px}
+h2 .hl{color:var(--hot);-webkit-text-stroke:2px var(--ink);text-shadow:3px 3px 0 var(--ink)}
+.lead{text-align:center;font-weight:700;opacity:.8;margin-bottom:20px}
+
+/* ---------- dress code ---------- */
+.dress{background:repeating-linear-gradient(45deg,#ffe0f1 0 18px,#fff 18px 36px)}
+.pj{font-size:70px;text-align:center;animation:wobble 3s ease-in-out infinite}
+.rules{list-style:none;display:grid;gap:10px;margin-top:10px}
+.rules li{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:10px 14px;font-weight:800;display:flex;gap:10px;align-items:center}
+.rules li span{font-size:22px}
+
+/* ---------- plan ---------- */
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.act{background:#fff;border:3px solid var(--ink);border-radius:18px;text-align:center;padding:14px 4px 10px;
+  box-shadow:3px 3px 0 var(--ink);cursor:pointer;transition:transform .15s;user-select:none}
+.act:nth-child(4n+1){background:var(--bubble)} .act:nth-child(4n+2){background:#e6d6ff}
+.act:nth-child(4n+3){background:#d2fff1} .act:nth-child(4n+4){background:#fffbc2}
+.act:hover{transform:translateY(-4px) rotate(-3deg)}
+.act.pop{animation:pop .5s}
+@keyframes pop{30%{transform:scale(1.25) rotate(8deg)}60%{transform:scale(.9) rotate(-6deg)}}
+.act .e{font-size:34px;display:block}
+.act .t{font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:1px;margin-top:4px}
+.act.gossip{grid-column:span 2}
+.act.gossip .t::after{content:" (for sure)";text-transform:none;letter-spacing:0;font-weight:800;color:var(--hot)}
+
+/* ---------- form ---------- */
+.field{display:block;font-weight:900;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;margin:20px 0 8px}
+.field small{text-transform:none;letter-spacing:0;font-weight:700;opacity:.65}
+input,textarea{width:100%;font:inherit;font-weight:700;font-size:16px;color:var(--ink);background:#fff;
+  border:3px solid var(--ink);border-radius:16px;padding:13px 15px;outline:none;transition:box-shadow .15s}
+input:focus,textarea:focus{box-shadow:4px 4px 0 var(--hot)}
+textarea{min-height:88px;resize:vertical}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.choice{border:3px solid var(--ink);border-radius:18px;background:#fff;text-align:center;padding:12px 4px;
+  font-weight:900;font-size:14px;cursor:pointer;transition:all .15s;user-select:none}
+.choice .emo{display:block;font-size:30px;margin-bottom:2px}
+.choice:hover{transform:translateY(-3px)}
+.choice.sel{background:var(--hot);color:#fff;box-shadow:4px 4px 0 var(--ink);transform:rotate(-2deg)}
+.btn{display:block;width:100%;margin-top:26px;font-family:"Bagel Fat One","Arial Black",Impact,sans-serif;font-size:24px;letter-spacing:.5px;
+  color:#fff;background:linear-gradient(90deg,var(--hot),var(--lilac),var(--hot));background-size:200% 100%;
+  border:4px solid var(--ink);border-radius:20px;padding:16px;cursor:pointer;box-shadow:6px 6px 0 var(--ink);
+  animation:shimmer 3s linear infinite;transition:transform .1s,box-shadow .1s}
+@keyframes shimmer{to{background-position:200% 0}}
+.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--ink)}
+.btn:disabled{opacity:.7;cursor:wait}
+.btn.secondary{background:#fff;color:var(--ink);font-size:18px;animation:none}
+.err{color:#d1003f;font-weight:900;text-align:center;margin-top:12px;min-height:20px}
+.hp{position:absolute;left:-9999px}
+
+/* ---------- confirm ---------- */
+#confirm{display:none;text-align:center}
+#confirm.show{display:block;animation:pop .6s}
+#confirm .big{font-size:84px;animation:wobble 2s ease-in-out infinite}
+.recap{display:inline-block;background:var(--bubble);border:3px solid var(--ink);border-radius:999px;padding:8px 18px;font-weight:900;margin:12px 0}
+.secret{background:var(--ink);color:#fff;border-radius:22px;padding:18px;margin:18px 0;text-align:left}
+.secret h3{font-family:"Bagel Fat One","Arial Black",Impact,sans-serif;font-weight:400;color:var(--lemon);font-size:22px;margin-bottom:8px}
+.secret .row{display:flex;gap:10px;font-weight:800;margin:6px 0}
+.secret .row b{color:var(--pink);min-width:72px}
+.secret a{color:var(--mint)}
+.cal-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.cal-btn{display:block;text-decoration:none;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:16px;
+  padding:12px 6px;font-weight:900;font-size:14px;box-shadow:3px 3px 0 var(--ink)}
+.cal-btn:hover{background:var(--lemon)}
+.mailnote{font-weight:700;font-size:14px;opacity:.75;margin-top:14px}
+.demo{background:var(--lemon);border:2px dashed var(--ink);border-radius:12px;padding:8px;font-size:13px;font-weight:800;margin-top:12px}
+
+footer{text-align:center;font-weight:900;margin-top:34px;color:#fff;text-shadow:2px 2px 0 var(--ink);font-size:15px}
+
+@media (max-width:520px){
+  .card{padding:28px 18px;box-shadow:7px 7px 0 var(--ink)}
+  .plan{grid-template-columns:repeat(3,1fr)}
+  .act.gossip{grid-column:span 1}
+  .act:last-child{grid-column:span 3}
+  .cd{min-width:62px}.cd .n{font-size:26px}
+  .cal-btns{grid-template-columns:1fr}
+  .sticker{font-size:38px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<div id="floaties" aria-hidden="true"></div>
+
+<div class="marquee" aria-hidden="true"><span>💖 PJs REQUIRED ✦ NO PAJAMAS = NO ENTRY ✦ GOSSIP GUARANTEED ✦ DANCE TILL YOU DROP ✦ BYE BYE 2026 ✦ SNACKS · DRINKS · GAMES ✦ 🌙 FRI DEC 18 · 7PM TILL WHENEVER ✦ 💅 GIRLS ONLY ✦</span></div>
+
+<div class="wrap">
+
+  <!-- ===================== INVITE ===================== -->
+  <div id="invite">
+
+    <section class="card hero">
+      <span class="sticker s1">🩷</span><span class="sticker s2">🌙</span>
+      <span class="sticker s3">🍿</span><span class="sticker s4">💅</span>
+
+      <span class="badge">✨ you're invited, babe ✨</span>
+      <span class="disco" aria-hidden="true">🪩</span>
+      <h1 aria-label="Pajama Party">
+        <span class="w"><span class="l">P</span><span class="l alt">A</span><span class="l alt2">J</span><span class="l">A</span><span class="l alt">M</span><span class="l alt2">A</span></span><br>
+        <span class="w"><span class="l alt">P</span><span class="l">A</span><span class="l alt2">R</span><span class="l alt">T</span><span class="l">Y</span></span>
+      </h1>
+      <div class="script">girls night ✿ end of year edition</div>
+      <p class="tag">Grab your <b>cutest (or ugliest) PJs</b> — we're sending 2026 off in style.</p>
+
+      <div class="details">
+        <div class="tile"><div class="ic">📅</div><div class="lbl">When</div><div class="val">Friday, Dec 18</div><div class="sub">2026</div></div>
+        <div class="tile"><div class="ic">⏰</div><div class="lbl">Time</div><div class="val">7 PM → whenever</div><div class="sub">stay as long as the vibes last</div></div>
+        <div class="tile"><div class="ic">📍</div><div class="lbl">Where</div>
+          <div class="val">2181 Madison Ave, Burnaby</div>
+          <div class="sub">Unit #2309 · buzzer 7195 · <a href="https://www.google.com/maps/search/?api=1&query=2181+Madison+Ave+Burnaby+BC" target="_blank" rel="noopener">open in maps ↗</a></div>
+        </div>
+      </div>
+
+      <div class="countdown" id="countdown">
+        <div class="cd"><div class="n" id="cdD">--</div><div class="c">days</div></div>
+        <div class="cd"><div class="n" id="cdH">--</div><div class="c">hrs</div></div>
+        <div class="cd"><div class="n" id="cdM">--</div><div class="c">min</div></div>
+        <div class="cd"><div class="n" id="cdS">--</div><div class="c">sec</div></div>
+      </div>
+      <div class="cd-msg" id="cdMsg">until the slumber party begins 🛌</div>
+    </section>
+
+    <section class="card dress">
+      <div class="pj">🩳👚</div>
+      <h2>Dress code: <span class="hl">PAJAMAS</span></h2>
+      <p class="lead">This is not a suggestion. It's the law. 👮‍♀️</p>
+      <ul class="rules">
+        <li><span>🧸</span>Onesies, silk sets, oversized tees, fuzzy socks — all welcome</li>
+        <li><span>🐰</span>Bonus points for slippers, eye masks &amp; matching sets</li>
+        <li><span>🚫</span>Jeans will be confiscated at the door (jk… unless?)</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>The <span class="hl">plan</span></h2>
+      <p class="lead">tap them, they're fun 👆</p>
+      <div class="plan" id="plan">
+        <div class="act" data-boom="🎲"><span class="e">🎲</span><span class="t">Play</span></div>
+        <div class="act" data-boom="🍹"><span class="e">🍹</span><span class="t">Drink</span></div>
+        <div class="act" data-boom="💃"><span class="e">💃</span><span class="t">Dance</span></div>
+        <div class="act" data-boom="🍕"><span class="e">🍕</span><span class="t">Food</span></div>
+        <div class="act" data-boom="💬"><span class="e">💬</span><span class="t">Talk</span></div>
+        <div class="act gossip" data-boom="🤫"><span class="e">🤫☕</span><span class="t">Gossip</span></div>
+        <div class="act" data-boom="✨"><span class="e">🥰</span><span class="t">Enjoy</span></div>
+      </div>
+    </section>
+
+    <!-- ===================== RSVP FORM ===================== -->
+    <section class="card" id="rsvp">
+      <h2>Are you <span class="hl">coming?!</span></h2>
+      <p class="lead">RSVP so we know how many snacks to buy 🍫</p>
+
+      <label class="field" for="name">Your name</label>
+      <input type="text" id="name" placeholder="e.g. Sara the Queen 👑" autocomplete="name" maxlength="80">
+
+      <label class="field" for="email">Your email <small>(we'll send your confirmation + calendar invite)</small></label>
+      <input type="email" id="email" placeholder="you@example.com" autocomplete="email" maxlength="120">
+
+      <label class="field">Can you make it?</label>
+      <div class="choices" id="choices">
+        <div class="choice" data-val="Coming"><span class="emo">🙋‍♀️</span>I'm coming!</div>
+        <div class="choice" data-val="Maybe"><span class="emo">🤔</span>Maybe</div>
+        <div class="choice" data-val="Can't make it"><span class="emo">😭</span>Can't</div>
+      </div>
+
+      <label class="field" for="note">Anything to mention? <small>(diet, allergies, song requests, tea to spill…)</small></label>
+      <textarea id="note" maxlength="1000" placeholder="I'm vegan / allergic to nuts / bringing my karaoke playlist / I have NEWS 👀"></textarea>
+
+      <input type="text" id="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <button class="btn" id="submit">Send my RSVP 💌</button>
+      <div class="err" id="err" role="alert"></div>
+    </section>
+  </div>
+
+  <!-- ===================== CONFIRMATION ===================== -->
+  <section class="card" id="confirm">
+    <div class="big" id="cEmoji">🎉</div>
+    <h2 id="cTitle">YAY you're coming!</h2>
+    <div class="recap" id="cRecap"></div>
+    <p class="lead" id="cSub">Pack your PJs. It's going to be iconic.</p>
+
+    <div class="secret" id="cDetails">
+      <h3>🗝️ How to get in</h3>
+      <div class="row"><b>Address</b><span>2181 Madison Ave, Burnaby, BC</span></div>
+      <div class="row"><b>Unit</b><span>#2309</span></div>
+      <div class="row"><b>Buzzer</b><span>7195</span></div>
+      <div class="row"><b>When</b><span>Fri Dec 18 · 7 PM → whenever</span></div>
+      <div class="row"><b>Map</b><span><a href="https://www.google.com/maps/search/?api=1&query=2181+Madison+Ave+Burnaby+BC" target="_blank" rel="noopener">open in Google Maps ↗</a></span></div>
+    </div>
+
+    <div id="calBlock">
+      <div class="field" style="text-align:center">📆 Add it to your calendar</div>
+      <div class="cal-btns">
+        <a class="cal-btn" id="calGoogle" target="_blank" rel="noopener">Google</a>
+        <a class="cal-btn" id="calOutlook" target="_blank" rel="noopener">Outlook</a>
+        <a class="cal-btn" id="calIcs" download="Girls-Pajama-Party.ics">Apple / .ics</a>
+      </div>
+      <p class="mailnote" id="cMail"></p>
+    </div>
+    <div class="demo" id="cDemo" style="display:none">⚠️ Demo mode: the RSVP backend isn't connected yet, so this wasn't saved or emailed. (Host: see README.md)</div>
+
+    <button class="btn secondary" id="againBtn">← back to the invite</button>
+  </section>
+
+  <footer>made with 💖, glitter &amp; zero chill · see you in your PJs</footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ============ CONFIG ============
+     Paste your Google Apps Script web-app URL here (see README.md).
+     It saves each RSVP to a Google Sheet, emails the guest a confirmation
+     with a calendar invite, and emails you a copy. */
+  var RSVP_ENDPOINT = "";
+
+  var START = new Date("2026-12-18T19:00:00-08:00");
+  var EVENT = {
+    title: "💖 Girls Pajama Party",
+    startUTC: "20261219T030000Z",           // Fri Dec 18, 7:00 PM Pacific
+    endUTC:   "20261219T100000Z",           // "whenever" → 2:00 AM
+    location: "2181 Madison Ave, Unit 2309, Burnaby, BC",
+    details: "End-of-year girls night! PJs REQUIRED.\nPlay · drink · dance · food · games · talk · gossip (for sure) · enjoy.\n\nUnit 2309 · Buzzer 7195\n7 PM until whenever."
+  };
+
+  /* ---------- floating emojis ---------- */
+  (function(){
+    var layer=document.getElementById("floaties");
+    var em=["💖","🩷","✨","⭐","🌙","🍿","🍕","💅","🪩","🍹","🧸","🎀","💜","🫧","👑"];
+    var n=window.innerWidth<520?16:28;
+    for(var i=0;i<n;i++){
+      var s=document.createElement("span");s.className="floaty";
+      s.textContent=em[Math.floor(Math.random()*em.length)];
+      s.style.left=(Math.random()*100)+"vw";
+      s.style.fontSize=(Math.random()*22+16)+"px";
+      s.style.opacity=(Math.random()*.5+.45);
+      s.style.setProperty("--dx",(Math.random()*120-60)+"px");
+      s.style.animationDuration=(Math.random()*12+12)+"s";
+      s.style.animationDelay=(-Math.random()*20)+"s";
+      layer.appendChild(s);
+    }
+  })();
+
+  /* ---------- sparkle trail ---------- */
+  (function(){
+    var last=0, sp=["✨","💖","⭐","💫"];
+    function spark(x,y){
+      var now=Date.now(); if(now-last<45) return; last=now;
+      var s=document.createElement("span");s.className="sparkle";
+      s.textContent=sp[Math.floor(Math.random()*sp.length)];
+      s.style.left=(x-8)+"px";s.style.top=(y-8)+"px";
+      document.body.appendChild(s);setTimeout(function(){s.remove();},800);
+    }
+    if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+      document.addEventListener("pointermove",function(e){spark(e.clientX,e.clientY);});
+    }
+  })();
+
+  /* ---------- confetti burst ---------- */
+  function burst(x,y,chars,count){
+    for(var i=0;i<(count||14);i++){
+      var s=document.createElement("span");s.className="sparkle";
+      s.textContent=chars[Math.floor(Math.random()*chars.length)];
+      s.style.fontSize=(Math.random()*16+16)+"px";
+      s.style.left=x+"px";s.style.top=y+"px";
+      s.style.transition="transform .9s cubic-bezier(.2,.8,.3,1), opacity .9s";
+      s.style.animation="none";
+      document.body.appendChild(s);
+      (function(el){
+        var a=Math.random()*Math.PI*2,d=Math.random()*140+60;
+        requestAnimationFrame(function(){requestAnimationFrame(function(){
+          el.style.transform="translate("+Math.cos(a)*d+"px,"+Math.sin(a)*d+"px) rotate("+(Math.random()*360)+"deg)";
+          el.style.opacity="0";
+        });});
+        setTimeout(function(){el.remove();},950);
+      })(s);
+    }
+  }
+
+  /* ---------- plan tiles ---------- */
+  document.querySelectorAll(".act").forEach(function(a){
+    a.addEventListener("click",function(e){
+      a.classList.remove("pop");void a.offsetWidth;a.classList.add("pop");
+      burst(e.clientX,e.clientY,[a.getAttribute("data-boom"),"✨","💖"],10);
+    });
+  });
+
+  /* ---------- countdown ---------- */
+  (function(){
+    var D=document.getElementById("cdD"),H=document.getElementById("cdH"),M=document.getElementById("cdM"),S=document.getElementById("cdS"),msg=document.getElementById("cdMsg");
+    function pad(n){return (n<10?"0":"")+n;}
+    function tick(){
+      var ms=START-new Date();
+      if(ms<=0){
+        document.getElementById("countdown").style.display="none";
+        msg.textContent= ms > -12*3600e3 ? "🪩 IT'S HAPPENING RIGHT NOW. GET HERE. 🪩" : "💖 thanks for the best night of the year!";
+        return;
+      }
+      var s=Math.floor(ms/1000);
+      D.textContent=Math.floor(s/86400);H.textContent=pad(Math.floor(s%86400/3600));
+      M.textContent=pad(Math.floor(s%3600/60));S.textContent=pad(s%60);
+      setTimeout(tick,1000);
+    }
+    tick();
+  })();
+
+  /* ---------- calendar links ---------- */
+  (function(){
+    var g="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(EVENT.title)
+      +"&dates="+EVENT.startUTC+"/"+EVENT.endUTC+"&location="+encodeURIComponent(EVENT.location)
+      +"&details="+encodeURIComponent(EVENT.details);
+    var o="https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject="
+      +encodeURIComponent(EVENT.title)+"&startdt=2026-12-18T19:00:00-08:00&enddt=2026-12-19T02:00:00-08:00"
+      +"&location="+encodeURIComponent(EVENT.location)+"&body="+encodeURIComponent(EVENT.details);
+    function esc(t){return t.replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");}
+    var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//PJ Party//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT",
+      "UID:girls-pj-party-2026-12-18@pjparty","DTSTAMP:20261201T000000Z",
+      "DTSTART:"+EVENT.startUTC,"DTEND:"+EVENT.endUTC,"SUMMARY:"+esc(EVENT.title),
+      "LOCATION:"+esc(EVENT.location),"DESCRIPTION:"+esc(EVENT.details),
+      "BEGIN:VALARM","TRIGGER:-PT3H","ACTION:DISPLAY","DESCRIPTION:PJ party tonight! 💖","END:VALARM",
+      "END:VEVENT","END:VCALENDAR"].join("\r\n");
+    document.getElementById("calGoogle").href=g;
+    document.getElementById("calOutlook").href=o;
+    var i=document.getElementById("calIcs");
+    try{i.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));}
+    catch(e){i.href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);}
+  })();
+
+  /* ---------- form ---------- */
+  var state={attending:""};
+  var choices=document.querySelectorAll(".choice");
+  choices.forEach(function(c){
+    c.addEventListener("click",function(e){
+      choices.forEach(function(x){x.classList.remove("sel");});c.classList.add("sel");
+      state.attending=c.getAttribute("data-val");
+      document.getElementById("err").textContent="";
+      if(state.attending==="Coming") burst(e.clientX,e.clientY,["💖","🎉","✨","🩷"],16);
+    });
+  });
+
+  var btn=document.getElementById("submit"), err=document.getElementById("err");
+  var BTN_TXT=btn.textContent;
+
+  btn.addEventListener("click",function(){
+    var name=document.getElementById("name").value.trim();
+    var email=document.getElementById("email").value.trim();
+    var note=document.getElementById("note").value.trim();
+    if(!name){err.textContent="What's your name, gorgeous? 💁‍♀️";return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){err.textContent="We need a real email to send your invite 💌";return;}
+    if(!state.attending){err.textContent="Tell us if you're coming!! 🙏";return;}
+    if(document.getElementById("website").value){return;} // bot
+
+    var payload={name:name,email:email,response:state.attending,
+      note:note,submittedAt:new Date().toISOString()};
+
+    btn.disabled=true;btn.textContent="Sending… 💫";err.textContent="";
+
+    if(!RSVP_ENDPOINT){
+      console.warn("RSVP_ENDPOINT is empty: running in demo mode.",payload);
+      setTimeout(function(){showConfirm(payload,true);},500);
+      return;
+    }
+    fetch(RSVP_ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)})
+      .then(function(r){return r.json();})
+      .then(function(d){ if(d&&d.ok){showConfirm(payload,false);} else {fail();} })
+      .catch(fail);
+  });
+
+  function fail(){
+    err.textContent="Oops, that didn't send 😩 try once more?";
+    btn.disabled=false;btn.textContent=BTN_TXT;
+  }
+
+  function showConfirm(p,demo){
+    var coming=p.response!=="Can't make it";
+    var E=document.getElementById("cEmoji"),T=document.getElementById("cTitle"),S=document.getElementById("cSub");
+    if(p.response==="Coming"){E.textContent="🎉";T.textContent="YAY you're coming!";S.textContent="Pack your PJs. It's going to be iconic. 💅";}
+    else if(p.response==="Maybe"){E.textContent="🤞";T.textContent="Ooh, fingers crossed!";S.textContent="We'll save you a spot on the couch. 🛋️";}
+    else{E.textContent="🥺";T.textContent="We'll miss you!";S.textContent="We'll gossip about you lovingly. 💜";}
+    document.getElementById("cRecap").textContent=p.name+(coming?" · Fri Dec 18 · 7 PM":" · next time babe 💜");
+    document.getElementById("cDetails").style.display=coming?"block":"none";
+    document.getElementById("calBlock").style.display=coming?"block":"none";
+    document.getElementById("cMail").textContent=coming&&!demo?"📬 A confirmation with a calendar invite is on its way to "+p.email+" (check spam just in case).":"";
+    document.getElementById("cDemo").style.display=demo?"block":"none";
+    document.getElementById("invite").style.display="none";
+    document.getElementById("confirm").classList.add("show");
+    window.scrollTo({top:0,behavior:"smooth"});
+    if(coming) setTimeout(function(){burst(window.innerWidth/2,window.innerHeight/3,["💖","🎉","✨","🩷","🪩","🍹"],40);},250);
+    btn.disabled=false;btn.textContent=BTN_TXT;
+  }
+
+  document.getElementById("againBtn").addEventListener("click",function(){
+    document.getElementById("confirm").classList.remove("show");
+    document.getElementById("invite").style.display="block";
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
