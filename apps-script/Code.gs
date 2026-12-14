@@ -10,6 +10,7 @@
  * Setup: see README.md in the project folder.
  */
 
+var SHEET_ID = "1J59M4cacolAdiWQihvwUV0XQgGOGmhyEM6x0hrhyx74";  // the "PJ Party RSVPs" Google Sheet
 var HOST_EMAIL = "";          // leave "" to use the Google account that owns the script
 var EVENT = {
   title: "💖 Girls Pajama Party",
@@ -18,7 +19,7 @@ var EVENT = {
   address: "2181 Madison Ave, Burnaby, BC",
   unit: "2309",
   buzzer: "7195",
-  pageUrl: ""                 // optional: paste your RSVP page URL here
+  pageUrl: "https://moaesmaeili.github.io/girls-pj-party/"
 };
 
 function doPost(e) {
@@ -55,7 +56,7 @@ function doGet() { return json({ ok: true, msg: "PJ party RSVP endpoint is alive
 /* ---------------- helpers ---------------- */
 
 function getSheet() {
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var ss = SpreadsheetApp.openById(SHEET_ID);
   var sh = ss.getSheetByName("RSVPs") || ss.insertSheet("RSVPs");
   if (sh.getLastRow() === 0) {
     sh.appendRow(["Submitted", "Name", "Email", "Response", "Diet", "Notes"]);
@@ -162,7 +163,7 @@ function sendHostCopy(name, email, response, diet, note) {
     subject: "PJ Party RSVP: " + name + " — " + response,
     body: "Name: " + name + "\nEmail: " + email + "\nResponse: " + response
       + "\nDiet: " + (diet || "(none)") + "\nNotes: " + (note || "(none)")
-      + "\n\nAll RSVPs: " + SpreadsheetApp.getActiveSpreadsheet().getUrl(),
+      + "\n\nAll RSVPs: " + SpreadsheetApp.openById(SHEET_ID).getUrl(),
     replyTo: email
   });
 }
